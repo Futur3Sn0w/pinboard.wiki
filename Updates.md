@@ -1,6 +1,6 @@
 ## Updates to Pinboard - The Material You Dashboard
 ***
-### v0.7.0 (7/16/22)
+### v0.7.0 (07/16/22)
 This update brings a handful of changes and new features for you to try!
 
 Major changes:
@@ -34,7 +34,7 @@ Known bugs and issues:
 
 ***
 
-### v0.6.0 (7/15/22)
+### v0.6.0 (07/15/22)
 This update brings a few tweaks, bug fixes, and just a couple user-facing features.
 
 Notable changes:
