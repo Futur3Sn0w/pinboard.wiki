@@ -1,5 +1,54 @@
-## Updates to Pinboard/Project Drops
+## Updates to Pinboard - The Material You Dashboard
 ***
+### v0.7.0 (7/16/22)
+This update brings a handful of changes and new features for you to try!
+
+Major changes:
+* **MOBILE SUPPORT!**
+   * Full-height shape creator with controls at the bottom
+   * Relocated sidebar to the bottom (Material 3)
+   * Touch-friendly Pinboard with easy-to-tap controls for adding & editing shapes, as well as navigating the site.
+   * Note: Mobile support, while available, is unfinished. There may still be bugs and issues with touchscreen devices.
+* Shape sizes are now available! Select widget sizes from the Custom Shape window.
+* **Movable Widgets beta** is now available for testing. Enable it from settings; beware of bugs!
+
+Minor changes:
+* Resetting the Pinboard now properly resets the alignment to Top.
+* Fully removed shapes drawer.
+* Added cancel button to Custom Shape window.
+* Updated the design of the opacity slider
+* Applied M3 design to widget inner-text textbox
+* Reverted to previous color implementation (results in better colors!)
+* Once again changed the titlebar/tab-title text. It's likely to change again, jsyk.
+
+Known bugs and issues:
+* **Movable Widgets beta** is extremely buggy and may break your Pinboard. Use caution when enabling, as you may have to reset Pinboard.
+* Only Small + Medium widget sizes are currently available. Larger sizes are temporarily disabled but will be added in a future update.
+* On mobile, the widget preview may not update when changing opacity. This will be fixed in a future update.
+   * Tapping on the screen will temporarily mitigate this issue.
+* There is a non-zero chance that the page label (Pinboard - Home, Pinboard - Settings, etc) may sometimes say "Pinboard - Pinboard" and get stuck until you refresh the page.
+   * This issue should be fixed, but it's unclear what _exactly_ causes it, so it's possible it may occur to you. 
+   * Feel free to report back if it does!
+* On Apple-Webkit browsers, some controls (specifically radiobuttons) may display incorrectly. 
+   * This _may_ be fixed in the future, however, it's possible that this is a limitation of Webkit.
+
+***
+
+### v0.6.0 (7/15/22)
+This update brings a few tweaks, bug fixes, and just a couple user-facing features.
+
+Notable changes:
+* Brand new 'Custom Shape' option! Click the add button to create a new custom pinned item. Choose a shape, opacity, and inner text!
+* Disabled preset shapes drawer. It may return in a future update, but for now, the 'Custom Shape' window replaces it.
+* Added new sections to Settings:
+   * _Movable Widgets_ - Allows users to opt-into the preview of movable Pinboard widgets. (Currently disabled)
+   * _Pinboard Version_ - Shows the version of Pinboard you're on.
+
+Other/misc changes:
+* Fixed mix-blend-mode issue when opening CSW (thanks @hubz!)
+* Disabled and hid the Widgets page. Similar to above, it may return in a future update, but for now, I'm focusing on the Pinboard functionality!
+***
+
 ### v0.5.0 (07/14/22)
 This update brings huge changes and enhancements in nearly every place, from navigation to functionality.
 
