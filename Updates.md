@@ -1,5 +1,39 @@
 ## Updates to Pinboard - The Material You Dashboard
 ***
+
+### v0.8.0 (07/18/22)
+This update brings an overhaul to the Settings page, as well as a few minor changes.
+
+Major changes:
+* **Settings** revamp:
+   * Expanding/collapsing categories for groups of settings
+   * New 'Labs' section for enabling alpha features (see below)
+   * Moved background color refresh toggle to Settings
+   * Added links & reset option(s) to about section
+* Introducing **Labs**: Enable, disable, and check the status of different upcoming/in-testing features.
+   * Your participation in labs is solely based on preference; no data is gathered in any lab.
+   * Labs are inherently **beta features**, and as such, will not be considered for bug reports until and unless they are released as a stable feature.
+   * Certain labs may lead to loss of your Pinboard pins. While this is a very rare occurrence, keep it in mind when enabling a lab.
+
+Minor changes:
+* Mobile stuff:
+   * Decreased shape size to allow more room for more pinned items
+   * Streamlined design of all views (Pinboard, Settings, CSW, etc)
+   * Increased size of various touch-targets
+* Updated design of various inputs with Material You:
+   * Switches/toggle-switches
+   * Option picker (CSW - widget size)
+* Split CSS into separate files for easier editing
+* Split legacy Widgets' JS into dedicated file
+* Moved JS/JQ from index to main.js
+* Custom shape window now closes when switching to/from Settings
+
+Labs:
+* (New) Contextual edit-mode:
+   * New flow for toggling Pinboard's edit mode. 
+   * Edit-mode activates with a right-click (or tap&hold) on any pinned item.
+   * Disable edit-mode by clicking outside of any pinned item.
+***
 ### v0.7.0 (07/16/22)
 This update brings a handful of changes and new features for you to try!
 
