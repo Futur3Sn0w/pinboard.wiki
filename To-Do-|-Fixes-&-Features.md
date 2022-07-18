@@ -1,4 +1,4 @@
-Here's a list of all the things I want/need to add or change. This also allows you to see what features could come in the future!
+Here's a list of some things to add or change. This also allows you to see what features could come in the future!
 
 ### Fixes: Issues or bugs that need to be addressed
 - [x] Pinboard alignment radiobuttons in Settings (fixed in **v0.8.0**)
