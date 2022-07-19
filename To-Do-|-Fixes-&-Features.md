@@ -10,6 +10,7 @@ Here's a list of some things to add or change. This also allows you to see what 
 - [x] Add background section to settings (added in **v0.8.0**)
 - [x] Add links to about section (added in **v0.8.0**)
 - [ ] Reorder widgets in edit mode
+- [ ] Edit widgets already on Pinboard
 
 ### Features: Requests or ideas to be experimented with adding
 - [ ] Recently deleted widgets
