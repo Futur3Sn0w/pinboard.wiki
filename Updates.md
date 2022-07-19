@@ -1,6 +1,28 @@
 ## Updates to Pinboard - The Material You Dashboard
 ***
 
+### v0.9.0 (07/19/22)
+
+Major changes:
+* Refreshed header:
+   * Header now blends with the content views (Pinboard, Settings, CSW)
+   * Smaller & less intrusive title text
+
+Minor changes:
+* Full-height content views
+* Updated new pinned item (+) button design
+* New pinned item button will now hide when not on Pinboard
+* This beta removes the Alignment option in settings. It will return in a later update.
+
+Labs:
+* (New) Rounded Corners
+   * Enable Material You-style rounded corners on contentView(s)
+* (New) Reorder Widgets
+   * Move widgets left or right from edit mode
+   * Note: Widgets made before v0.9.0 will NOT be movable. Only ones you add following the update will be.
+   * Clicking/tapping a move arrow may deselect the shape. This is a known bug and should be fixed soon.
+
+***
 ### v0.8.0 (07/18/22)
 This update brings an overhaul to the Settings page, as well as a few minor changes.
 
