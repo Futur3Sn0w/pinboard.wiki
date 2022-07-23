@@ -1,5 +1,12 @@
 ## Updates to Pinboard - The Material You Dashboard
 ***
+### v0.10.0 (07/23/22)
+This update brings initial **PWA support** to Pinboard.
+You can now install Pinboard as an app and use it offline!
+
+_More info to follow..._
+
+***
 
 ### v0.9.0 (07/19/22)
 
